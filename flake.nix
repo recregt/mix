@@ -5,7 +5,7 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
     crane.url = "github:ipetkov/crane";
     rust-overlay = {
-      url = "github:oxalica/rust-overlay/c85ccd343087c57da6021cafa1647142ad03e32e";
+      url = "github:oxalica/rust-overlay/93a5aa0ef31fd52f347bcb5b2c10e822f7fd636b";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
